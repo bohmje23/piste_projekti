@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://bw5tv7oumidm"]
+
+[ext_resource type="Texture2D" uid="uid://doua2h1olohgi" path="res://icon.svg" id="1_ddxro"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ddebb"]
+
+[node name="Platform" type="StaticBody2D"]
+position = Vector2(1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 0)
+scale = Vector2(2.00476, 0.30523)
+shape = SubResource("CircleShape2D_ddebb")
+
+[node name="Sprite2D" type="TextureRect" parent="."]
+offset_left = -23.0
+offset_top = -10.0
+offset_right = 105.0
+offset_bottom = 118.0
+scale = Vector2(0.335938, 0.148438)
+texture = ExtResource("1_ddxro")
