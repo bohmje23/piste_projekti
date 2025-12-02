@@ -1,21 +1,23 @@
 [gd_scene load_steps=3 format=3 uid="uid://bw5tv7oumidm"]
 
-[ext_resource type="Texture2D" uid="uid://doua2h1olohgi" path="res://icon.svg" id="1_ddxro"]
+[ext_resource type="Texture2D" uid="uid://0bx6mee83sv" path="res://start_platform.png" id="1_wvs1c"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ddebb"]
+[sub_resource type="CircleShape2D" id="CircleShape2D_8nnmd"]
 
 [node name="Platform" type="StaticBody2D"]
 position = Vector2(1, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-1, 0)
-scale = Vector2(2.00476, 0.30523)
-shape = SubResource("CircleShape2D_ddebb")
+position = Vector2(4.76837e-07, 1)
+rotation = -0.00110654
+scale = Vector2(1.86073, 0.531763)
+shape = SubResource("CircleShape2D_8nnmd")
 
 [node name="Sprite2D" type="TextureRect" parent="."]
-offset_left = -23.0
-offset_top = -10.0
-offset_right = 105.0
-offset_bottom = 118.0
-scale = Vector2(0.335938, 0.148438)
-texture = ExtResource("1_ddxro")
+offset_left = -30.0
+offset_top = -17.0
+offset_right = 74.0
+offset_bottom = 77.0
+scale = Vector2(0.564757, 0.281541)
+texture = ExtResource("1_wvs1c")
+expand_mode = 1

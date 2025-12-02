@@ -1,0 +1,11 @@
+res://game.tscn
+res://gameover.tscn
+res://login_menu.tscn
+res://main_menu.tscn
+res://platform.tscn
+res://platform_test.tscn
+res://player.tscn
+res://timer_ui.tscn
+res://player.gd
+res://platforms.gd
+res://main_menu.gd

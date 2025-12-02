@@ -1,12 +1,13 @@
-[gd_scene load_steps=15 format=3 uid="uid://ds3x2rd0lqn31"]
+[gd_scene load_steps=16 format=3 uid="uid://ds3x2rd0lqn31"]
 
 [ext_resource type="Texture2D" uid="uid://y4rka3601hnv" path="res://placeholder.png" id="1_4s8g6"]
 [ext_resource type="Script" path="res://player.gd" id="1_w5ob3"]
-[ext_resource type="Texture2D" uid="uid://doua2h1olohgi" path="res://icon.svg" id="3_34cmd"]
+[ext_resource type="Texture2D" uid="uid://0bx6mee83sv" path="res://start_platform.png" id="3_thuch"]
 [ext_resource type="Script" path="res://platforms.gd" id="4_fukja"]
 [ext_resource type="Script" path="res://game_camera.gd" id="4_s1wek"]
 [ext_resource type="PackedScene" uid="uid://bw5tv7oumidm" path="res://platform.tscn" id="5_3xnp1"]
 [ext_resource type="PackedScene" uid="uid://duh8havg5t6ol" path="res://gameover.tscn" id="7_etv1n"]
+[ext_resource type="Texture2D" uid="uid://sy2yp86c0vvt" path="res://background.png" id="7_j6id2"]
 [ext_resource type="PackedScene" uid="uid://c36pg4q31fqcm" path="res://timer_ui.tscn" id="7_yu44u"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hb3bq"]
@@ -42,7 +43,7 @@ animations = [{
 size = Vector2(32, 54)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j4g5j"]
-size = Vector2(126.872, 111)
+size = Vector2(136.311, 65.9235)
 
 [node name="Game" type="Node2D"]
 position = Vector2(965, 601)
@@ -68,12 +69,13 @@ position = Vector2(0, 401)
 scale = Vector2(-9.67639, 0.894982)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StartPlatform"]
-position = Vector2(0.306129, 9.5)
+position = Vector2(-5.0122, -31.844)
 shape = SubResource("RectangleShape2D_j4g5j")
 
 [node name="Sprite2D" type="Sprite2D" parent="StartPlatform"]
-position = Vector2(0, 5)
-texture = ExtResource("3_34cmd")
+position = Vector2(-7.9148, -51.0329)
+scale = Vector2(0.267591, 1.11917)
+texture = ExtResource("3_thuch")
 
 [node name="Platforms" type="Node2D" parent="."]
 position = Vector2(13, 54)
@@ -100,9 +102,25 @@ offset_right = -1607.0
 offset_bottom = -932.0
 
 [node name="InfoLabel" type="Label" parent="."]
-offset_left = -187.0
+offset_left = -154.0
 offset_top = 196.0
-offset_right = 131.0
+offset_right = 164.0
 offset_bottom = 244.0
 theme_override_font_sizes/font_size = 30
 text = "Press \"SPACE\" to start"
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0, 0.5)
+motion_mirroring = Vector2(0, 1080)
+
+[node name="BG1" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(959, 534)
+scale = Vector2(1.04062, 1.0537)
+texture = ExtResource("7_j6id2")
+
+[node name="BG2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(1004, 539)
+scale = Vector2(-1.0723, -1.08899)
+texture = ExtResource("7_j6id2")

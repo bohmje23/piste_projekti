@@ -1,0 +1,10 @@
+Control
+Button
+ScrollContainer
+Label
+VBoxContainer
+Panel
+TextureRect
+Sprite2D
+ParallaxLayer
+ParallaxBackground
