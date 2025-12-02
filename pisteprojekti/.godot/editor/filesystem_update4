@@ -9,3 +9,5 @@ res://timer_ui.tscn
 res://player.gd
 res://platforms.gd
 res://main_menu.gd
+res://TimerUI.gd
+res://game_camera.gd

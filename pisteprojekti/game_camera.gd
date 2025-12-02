@@ -2,7 +2,7 @@ extends Camera2D
 
 @export var scroll_speed: float = 200
 @export var max_scroll_speed: float = 600
-@export var speed_increase_rate: float = 5.0  # how fast difficulty scales
+@export var speed_increase_rate: float = 3.0  # how fast difficulty scales
 
 var scrolling: bool = false
 var final_time: float = 0.0
@@ -26,7 +26,6 @@ func _process(delta: float) -> void:
 	_check_player_out_of_bounds()
 
 func _update_difficulty(delta: float) -> void:
-	# Gradually increase scroll speed over time, capped at max_scroll_speed
 	scroll_speed = min(scroll_speed + speed_increase_rate * delta, max_scroll_speed)
 
 func _check_player_out_of_bounds() -> void:
